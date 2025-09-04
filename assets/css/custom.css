@@ -1,0 +1,373 @@
+/**
+ * Kadim Mentörlük - Custom Styles
+ * AdminLTE 3 özelleştirmeleri ve branding
+ */
+
+/* ================================
+   Color Variables (Kadim Theme)
+   ================================ */
+:root {
+  --kadim-primary: #2c5f41;     /* Koyu yeşil (çınar) */
+  --kadim-secondary: #4a7c59;   /* Orta yeşil */
+  --kadim-success: #5cb85c;     /* Başarı yeşili */
+  --kadim-info: #17a2b8;       /* Bilgi mavisi */
+  --kadim-warning: #f0ad4e;     /* Uyarı sarısı */
+  --kadim-danger: #d9534f;      /* Hata kırmızısı */
+  --kadim-light: #f8f9fa;       /* Açık gri */
+  --kadim-dark: #1a252f;        /* Koyu gri */
+  --kadim-gradient: linear-gradient(135deg, #2c5f41 0%, #4a7c59 100%);
+}
+
+/* ================================
+   Login Page Styles
+   ================================ */
+
+/* Login page background */
+.login-page {
+  background: var(--kadim-gradient);
+  background-attachment: fixed;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Login page overlay pattern */
+.login-page::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('data:image/svg+xml,<svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><g fill="none" fill-rule="evenodd"><g fill="%23ffffff" fill-opacity="0.03"><circle cx="30" cy="30" r="2"/></g></svg>');
+  pointer-events: none;
+}
+
+/* Login box */
+.login-box {
+  position: relative;
+  z-index: 1;
+}
+
+/* Login logo */
+.login-logo a {
+  color: #ffffff;
+  font-size: 2.1rem;
+  font-weight: 300;
+  text-decoration: none;
+}
+
+.login-logo a:hover {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.login-logo .brand-image {
+  filter: brightness(0) invert(1); /* Logo beyaz yap */
+}
+
+/* Login card */
+.login-box .card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.login-card-body {
+  padding: 2.5rem 2rem;
+}
+
+.login-box-msg {
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--kadim-dark);
+  text-align: center;
+}
+
+/* ================================
+   Form Styles
+   ================================ */
+
+/* Input groups */
+.input-group {
+  margin-bottom: 1.2rem;
+}
+
+.input-group .form-control {
+  border-radius: 25px 0 0 25px;
+  border: 2px solid #e9ecef;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.input-group .form-control:focus {
+  border-color: var(--kadim-primary);
+  box-shadow: 0 0 0 0.2rem rgba(44, 95, 65, 0.25);
+}
+
+.input-group-text {
+  background: var(--kadim-primary);
+  color: white;
+  border: 2px solid var(--kadim-primary);
+  border-radius: 0 25px 25px 0;
+  border-left: none;
+  padding: 0.75rem 1rem;
+}
+
+/* Form validation styles */
+.form-control.is-invalid {
+  border-color: var(--kadim-danger);
+}
+
+.invalid-feedback {
+  display: block;
+  font-size: 0.875rem;
+  color: var(--kadim-danger);
+  margin-top: 0.25rem;
+  margin-left: 1rem;
+}
+
+/* ================================
+   Button Styles
+   ================================ */
+
+.btn-primary {
+  background: var(--kadim-gradient);
+  border: none;
+  border-radius: 25px;
+  padding: 0.75rem 1.5rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #1e4229 0%, #3a6b48 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(44, 95, 65, 0.3);
+}
+
+.btn-primary:focus {
+  box-shadow: 0 0 0 0.2rem rgba(44, 95, 65, 0.25);
+}
+
+.btn-primary:disabled {
+  background: #6c757d;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Loading spinner */
+.spinner-border-sm {
+  width: 1rem;
+  height: 1rem;
+}
+
+/* ================================
+   Checkbox Styles (Remember Me)
+   ================================ */
+
+.icheck-primary input[type="checkbox"]:checked + label::before {
+  background-color: var(--kadim-primary);
+  border-color: var(--kadim-primary);
+}
+
+.icheck-primary input[type="checkbox"]:focus + label::before {
+  box-shadow: 0 0 0 0.2rem rgba(44, 95, 65, 0.25);
+}
+
+/* ================================
+   Alert Styles
+   ================================ */
+
+.alert {
+  border-radius: 10px;
+  border: none;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+}
+
+.alert-success {
+  background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+  color: #155724;
+}
+
+.alert-danger {
+  background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+  color: #721c24;
+}
+
+.alert i {
+  margin-right: 0.5rem;
+}
+
+/* ================================
+   Links Styles
+   ================================ */
+
+a.text-primary {
+  color: var(--kadim-primary) !important;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+a.text-primary:hover {
+  color: var(--kadim-secondary) !important;
+  text-decoration: none;
+}
+
+/* ================================
+   Loading States
+   ================================ */
+
+.form-loading {
+  pointer-events: none;
+  opacity: 0.7;
+}
+
+.form-loading .form-control {
+  background-color: #f8f9fa;
+}
+
+/* Page loading overlay */
+body.loading::after {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.8);
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ================================
+   Demo Credentials Box
+   ================================ */
+
+.bg-light {
+  background-color: var(--kadim-light) !important;
+  border-left: 4px solid var(--kadim-primary);
+}
+
+/* ================================
+   Footer Styles
+   ================================ */
+
+.login-box + div {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.login-box + div a {
+  color: rgba(255, 255, 255, 0.9);
+  text-decoration: none;
+}
+
+.login-box + div a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+/* ================================
+   Responsive Design
+   ================================ */
+
+@media (max-width: 576px) {
+  .login-box {
+    width: 90%;
+    margin: 5% auto;
+  }
+  
+  .login-card-body {
+    padding: 2rem 1.5rem;
+  }
+  
+  .login-logo a {
+    font-size: 1.8rem;
+  }
+  
+  .input-group .form-control,
+  .input-group-text {
+    padding: 0.6rem 0.8rem;
+    font-size: 0.9rem;
+  }
+  
+  .btn-primary {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 375px) {
+  .login-box {
+    width: 95%;
+  }
+  
+  .login-card-body {
+    padding: 1.5rem 1rem;
+  }
+  
+  .row > .col-8,
+  .row > .col-4 {
+    flex: none;
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+  
+  .btn-primary {
+    width: 100%;
+  }
+}
+
+/* ================================
+   Animation Effects
+   ================================ */
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.login-box {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.alert {
+  animation: fadeInUp 0.4s ease-out;
+}
+
+/* ================================
+   Custom Scrollbar
+   ================================ */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--kadim-primary);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--kadim-secondary);
+}
